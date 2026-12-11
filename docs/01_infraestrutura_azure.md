@@ -30,8 +30,17 @@ e servir de origem ao relatório Power BI.
 - <usuário de leitura para o Power BI, se houver>
 
 ## Custo e encerramento
-- Estimativa: <valor/mês ou "dentro do crédito gratuito">
-- Para encerrar: excluir o grupo de recursos remove servidor e banco.
+- **Assinatura:** Azure for Students (crédito de US$ 100, válido por 12 meses,
+  sem cartão de crédito). Não há cobrança em cartão: o consumo sai do crédito.
+- **Consumo estimado:** <valor consumido até aqui, visto em Cost Management +
+  Billing> de US$ 100. O banco foi configurado como <serverless com pausa
+  automática / outro>, para consumir só durante a carga e as consultas.
+- **Controle de custo:** acompanhei o saldo do crédito pelo portal e <criei um
+  alerta de orçamento, se criou>.
+- **Encerramento:** ao terminar o projeto, excluir o grupo de recursos remove
+  servidor e banco e interrompe qualquer consumo de crédito.
+- **Impacto no portfólio:** o relatório publicado usa arquivos CSV, então não
+  depende do servidor continuar ativo depois do encerramento ou do fim do crédito.
 
 ## Problemas encontrados
 - **Seleção da região do servidor:** o Tenant a que tenho acesso limitou as regiões
@@ -46,7 +55,12 @@ e servir de origem ao relatório Power BI.
   - Custo e nível de preço: confirmar se o nível desejado está disponível na região.
   - Dados: como são 100% sintéticos, a localização não gera questão de
     residência de dados.
-- <ex.: erro de conexão por firewall; como resolveu — preencher se houver>
+
+-Limitação conhecida: neste laboratório o Power BI se conecta com o mesmo
+  login usado na criação do banco. Em produção, o correto é um usuário
+  dedicado, somente leitura (por exemplo, com a função db_datareader), e sem
+  permissão de escrita ou de administração. Não foi criado aqui porque o foco
+  do projeto é o relatório.
 
 ## Próximo passo
 → [02 · Geração e carga de dados](02_geracao_e_carga.md)
