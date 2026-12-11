@@ -46,7 +46,6 @@ e servir de origem ao relatório Power BI.
   - Custo e nível de preço: confirmar se o nível desejado está disponível na região.
   - Dados: como são 100% sintéticos, a localização não gera questão de
     residência de dados.
-- <ex.: erro de conexão por firewall; como resolveu — preencher se houver>
 
 ## Próximo passo
 → [02 · Geração e carga de dados](02_geracao_e_carga.md)
