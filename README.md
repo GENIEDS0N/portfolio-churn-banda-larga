@@ -22,17 +22,16 @@ IR = 1 − CHURN / SOLICITAÇÕES, calculado em cada base de contagem.
 
 ## Veja o relatório
 - [Relatório em PDF](docs/portfolio_churn_banda_larga_v2.pdf)
-- <captura de uma ou duas páginas, opcional>
 
 ## Como foi construído
-1. **Dados sintéticos:** gerados por script (pasta `geracao/`). <1 frase: período nov/2023 a nov/2026 e o que o gerador parametriza>
+1. **Dados sintéticos:** gerados por script (pasta `geracao/`), com semente fixa, para o resultado ser reproduzível. Cobrem nov/2023 a nov/2026, com 20.000 titulares e cerca de 7.000 solicitações. A base bruta de solicitações traz sujeira proposital (caixa alta, espaços, motivo vazio e duplicatas) para exercitar a limpeza em SQL.
 2. **Infraestrutura:** Azure SQL Database em France Central, com crédito de estudante. [Detalhes](docs/01_infraestrutura_azure.md)
 3. **Modelo dimensional:** [documentação](docs/modelo_dimensional.md) e [dicionário de dados](docs/dicionario_de_dados.md)
 4. **Relatório:** Power BI em modo Importação, conectado ao Azure SQL. Inclui uma aba de validação com conferência manual dos números.
 
 ## Estrutura do repositório
-- `dados/`: <o que há aqui>
-- `geracao/`: <o que há aqui>
+- `dados/`: CSVs sintéticos gerados pelo script (clientes, serviços, localidades e solicitações brutas).
+- `geracao/`: script `gerar_base_sintetica.py`, que cria os CSVs de `dados/`.
 - `docs/`: documentação e PDF do relatório
 
 ## Limites
