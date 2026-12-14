@@ -12,6 +12,7 @@ e servir de origem ao relatório Power BI.
 |---|---|---|
 | Serviço | Azure SQL Database (banco único) | Banco gerenciado, compatível com T-SQL e com o SSMS |
 | Região | France Central | Região liberada para o meu Tenant (ver "Problemas encontrados") |
+| Nível de preço | Serverless, General Purpose, Gen5 (GP_S_Gen5_2, até 2 vCores) | Computação que escala conforme o uso, em vez de capacidade fixa |
 | Autenticação | Microsoft Entra ID | Login da conta do próprio Tenant, sem senha de banco para guardar |
 | Cliente de conexão | SQL Server Management Studio (SSMS) | Consultas, criação dos esquemas e carga |
 
@@ -30,6 +31,7 @@ e servir de origem ao relatório Power BI.
 ## Custo e encerramento
 - **Assinatura:** Azure for Students (crédito de US$ 100, válido por 12 meses,
   sem cartão de crédito). Não há cobrança em cartão: o consumo sai do crédito.
+- **Modelo de computação:** o banco usa o modelo serverless, que cobra pela computação usada e permite pausa automática em períodos sem atividade.
 - **Controle de custo:** o saldo do crédito pode ser acompanhado no portal, em Cost Management + Billing.
 - **Encerramento:** ao terminar o projeto, excluir o grupo de recursos remove
   servidor e banco e interrompe qualquer consumo de crédito.
