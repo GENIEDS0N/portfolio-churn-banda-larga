@@ -1,5 +1,5 @@
 
-# gerar_base_sintetica.py - base 100% SINTETICA de banda larga (nenhum dado real/TIM)
+# gerar_base_sintetica.py - base 100% SINTETICA de banda larga (nenhum dado real de qualquer empresa)
 import numpy as np, pandas as pd, os
 SEED=20261207; rng=np.random.default_rng(SEED)
 N_CLI=20000; N_REQ_ALVO=7000
